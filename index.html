@@ -101,9 +101,7 @@
 
 <script type="application/json" id="data">
 [
-{"n":"7.1","q":"Digital systems represent and manipulate continuous signals of information. (True / False)","choices":["True","False"],"answer":1,"explain":"They process digital (discrete) signals of information."},
 {"n":"7.2","q":"Which of these is a property of digital signals?","choices":["they take infinitely many values","they take only two levels, 0 and 1","they cannot be stored","they are always continuous in time and value"],"answer":1,"explain":"Digital = discrete levels (binary 0/1)."},
-{"n":"7.3","q":"The output of a combinational logic circuit depends only on its current inputs. (True / False)","choices":["True","False"],"answer":0,"explain":"No memory, no feedback, no clock."},
 {"n":"7.4","q":"Which of the following is NOT a combinational circuit?","choices":["full adder","multiplexer","decoder","counter"],"answer":3,"explain":"A counter stores its count (memory) \u2192 sequential."},
 {"n":"7.5","q":"The sequential logic circuit contains:","choices":["Logic gates","memory element","feedback","all of the above"],"answer":3,"explain":"Sequential circuits are built from gates plus memory elements connected with feedback."},
 {"n":"7.6","q":"A circuit has flip-flops whose outputs are fed back to its gates. The circuit is \u2026","choices":["combinational","sequential","analog","a decoder"],"answer":1,"explain":"Memory + feedback \u2192 sequential."},
@@ -117,11 +115,9 @@
 {"n":"8.4","q":"For a half adder with x = 1, y = 1: S = ?, C = ?","choices":["S = 1, C = 0","S = 0, C = 1","S = 1, C = 1","S = 0, C = 0"],"answer":1,"explain":"1 + 1 = 10\u2082."},
 {"n":"8.5","q":"The gates required to build a half adder are \u2026","choices":["EX-OR and NOR","EX-OR and OR","EX-OR and AND","Four NANDs"],"answer":2,"explain":"S = x \u2295 y (XOR), C = xy (AND)."},
 {"n":"8.6","q":"A full adder can be built from \u2026","choices":["two half adders and an OR gate","two half adders and an AND gate","one half adder and an XOR gate","three XOR gates"],"answer":0,"explain":"HA1 adds X, Y; HA2 adds Cin; the OR combines the two carries."},
-{"n":"10.1","q":"A binary decoder converts the input line decimal number into binary. (True / False)","choices":["True","False"],"answer":1,"explain":"That is an encoder. A decoder converts an n-bit binary input into one of 2\u207f (decimal) output lines."},
 {"n":"10.2","q":"The device that converts 8 input lines (one active) into a 3-bit binary code is a/an \u2026","choices":["decoder","encoder","multiplexer","demultiplexer"],"answer":1,"explain":"8 \u00d7 3 encoder."},
 {"n":"10.3","q":"The device which converts binary input data to decimal is \u2026","choices":["encoder","multiplexer","demultiplexer","decoder"],"answer":3,"explain":"Decoder: binary code in \u2192 the output line with that decimal number goes to 1."},
 {"n":"10.4","q":"A 3 \u00d7 8 decoder has its inputs ABC = 110. Which output is 1?","choices":["D3","D6","D1","D0 to D5"],"answer":1,"explain":"110\u2082 = 6 \u2192 only D6 = 1."},
-{"n":"11.1","q":"An 8-to-1 MUX has 2 selection lines. (True / False)","choices":["True","False"],"answer":1,"explain":"2\u207f = 8 \u2192 n = 3 selection lines."},
 {"n":"11.2","q":"A 16-to-1 multiplexer has \u2026 selection lines.","choices":["2","4","8","16"],"answer":1,"explain":"2\u2074 = 16."},
 {"n":"11.3","q":"The number of control lines for a 32-to-1 MUX is \u2026","choices":["4","5","16","6"],"answer":1,"explain":"2\u2075 = 32."},
 {"n":"11.4","q":"A MUX has 6 select lines. How many data inputs can it have?","choices":["12","32","64","36"],"answer":2,"explain":"2\u2076 = 64."},
